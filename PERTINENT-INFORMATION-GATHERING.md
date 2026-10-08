@@ -210,3 +210,9 @@ The relay module allows the Arduinoto safely control high power devices such as 
 
 The solar panel converts sunlight into sunlight into electrical to the power the system or charge the battery.
 
+**DIRECT SOLUTIONS:**
+
+“The automated plant nursery uses sensors, actuators, and a controller to automatically monitor and control watering, temperature, humidity, lighting, and seed sowing, reducing manual effort and improving plant growth.”
+
+ESTIMATED TOTAL COST: 3500-4000.
+
