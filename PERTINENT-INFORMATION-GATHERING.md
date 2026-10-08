@@ -119,4 +119,94 @@ Cuts grass and weeds to maintain the area around the plants.
 13.
 <img width="100" height="100" alt="WhatsApp Image 2026-10-06 at 11 56 28 PM" src="https://github.com/user-attachments/assets/0ebac117-6834-454c-87ba-fc167d3b9354" />
 
-Storage of seeds and supplies them continously to the seed metering unit for sowing.
+Storage of seeds and supplies them continuously to the seed metering unit for sowing.
+
+
+***
+14.
+<img width="100" height="100" alt="WhatsApp Image 2026-10-08 at 9 54 25 PM" src="https://github.com/user-attachments/assets/27466cdd-09e3-413e-8cf3-9db34fd7caaf" />
+
+The seed metering disc rotates and carries seeds from the hopper, then releases them one by one into the soil at regular intervals.
+
+
+***
+
+15.
+<img width="100" height="100" alt="WhatsApp Image 2026-10-08 at 9 59 24 PM" src="https://github.com/user-attachments/assets/c8af708f-084e-44b1-ad19-f7cb3120892b" />
+
+The light sensor detects the intensity of light and sends the information to the arduino, which can control the grow light automatically.
+
+
+***
+
+16.
+<img width="100" height="100" alt="WhatsApp Image 2026-10-08 at 10 03 18 PM" src="https://github.com/user-attachments/assets/5772bde9-264c-4655-93aa-e847cbe2426f" />
+
+The dc submersible water pump uses electrical energy to rotate an impeller and pump water from the tank to the plants.
+
+
+***
+
+17.
+<img width="100" height="100" alt="WhatsApp Image 2026-10-08 at 10 06 56 PM" src="https://github.com/user-attachments/assets/17b2c032-5de0-4613-ad70-d50da06530c3" />
+
+The switch controls the power supply by opening or closing the electrical circuit.
+
+
+***
+
+18.
+<img width="100" height="100" alt="WhatsApp Image 2026-10-08 at 10 09 31 PM" src="https://github.com/user-attachments/assets/8a819036-1f73-4949-91bb-237f41774d36" />
+
+The thermistor detects temperature changes by changing its electrical resistance.
+
+***
+
+19.
+<img width="100" height="100" alt="WhatsApp Image 2026-10-08 at 10 12 08 PM" src="https://github.com/user-attachments/assets/56525b7a-3874-4ad9-949d-da69f7a77be8" />
+
+The humidity sensor measures the moisture content in the air and sends the information to the arduino for automatic control.
+
+***
+
+20.
+<img width="100" height="100" alt="WhatsApp Image 2026-10-08 at 10 14 53 PM" src="https://github.com/user-attachments/assets/319b6480-c660-47d6-be25-672c776ab3f0" />
+
+The fan circulates air and helps maintain suitable temperature and ventilation in the plant nursery.
+
+***
+
+21.
+<img width="100" height="100" alt="WhatsApp Image 2026-10-08 at 10 17 42 PM" src="https://github.com/user-attachments/assets/5f2f721e-3a55-409d-9990-66bbd115a386" />
+
+The servo motor provides precise angular movement and can be used to control the opening and closing of a seed release mechanism.
+
+***
+
+22.
+<img width="100" height="100" alt="WhatsApp Image 2026-10-08 at 10 20 38 PM" src="https://github.com/user-attachments/assets/6c334e92-091f-456a-a10e-c07314fd4a77" />
+
+The buzzer produces an audible alert to inform the user about the user about the machine's status or a particular condition.
+
+***
+
+23.
+<img width="100" height="100" alt="WhatsApp Image 2026-10-08 at 10 23 25 PM" src="https://github.com/user-attachments/assets/473556f8-65b6-4a49-a9b9-e04cfb3f5ddd" />
+
+The agitator keeps the seeds moving inside the hopper and prevents blockage, ensuring  a continuous supply of seeds to the metering disc.
+
+***
+
+24.
+<img width="100" height="100" alt="WhatsApp Image 2026-10-08 at 10 27 11 PM" src="https://github.com/user-attachments/assets/ec11bfd9-cde6-482b-b7b1-94d7c03b9d3a" />
+
+The relay module allows the Arduinoto safely control high power devices such as a water pump, fan, or motor.
+
+
+***
+
+25.
+<img width="100" height="100" alt="WhatsApp Image 2026-10-08 at 10 30 55 PM" src="https://github.com/user-attachments/assets/edd7ffff-c306-491c-97a7-332de83074fd" />
+
+The solar panel converts sunlight into sunlight into electrical to the power the system or charge the battery.
+
